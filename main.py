@@ -3,8 +3,8 @@
 import os
 
 ENTRY = (
-    "In my dream that beeping was the microwave finishing my burrito. "
-    "I wasn't about to wake up and eat it cold in real life."
+    "My half-asleep brain filed that alarm under 'someone else's phone' "
+    "and went back to sleep out of respect for their privacy."
 )
 
 assert 1 <= len(ENTRY) <= 140, f"entry must be 1-140 chars, got {len(ENTRY)}"
